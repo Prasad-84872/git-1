@@ -1,0 +1,65 @@
+/* Footer.css */
+
+.footer-container {
+  background-color: #1e3a8a; /* Navy blue */
+  color: #ffffff; /* White */
+  padding: 20px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap; /* Ensures content wraps on smaller screens */
+}
+
+.footer-section {
+  flex: 1;
+  margin-right: 20px;
+}
+
+.footer-appname {
+  margin-top: 20px;
+  font-size: 18px; /* Slightly increased font size for better visibility */
+}
+
+.footer-copyright {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Button styles */
+.bg {
+  background-color: #0a369d; /* Dark blue */
+  border-radius: 40px;
+  height: 60px;
+  width: 160px;
+  border: none;
+  color: white;
+  transition: transform 0.2s ease-in-out, background-color 0.2s ease-in-out;
+  margin-right: 750px;
+  display: flex;
+  align-items: center; /* Vertically centers text inside the button */
+  justify-content: center; /* Horizontally centers text inside the button */
+}
+
+.bg:hover {
+  background-color: #09276a; /* Slightly darker blue on hover */
+  transform: scale(1.08);
+}
+
+/* Media query for smaller screens */
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+  }
+
+  .footer-section {
+    margin-right: 0;
+    margin-bottom: 20px; /* Adds spacing between sections on smaller screens */
+  }
+
+  .bg {
+    margin-right: 0;
+    margin-bottom: 20px; /* Adds spacing below the button on smaller screens */
+  }
+}
